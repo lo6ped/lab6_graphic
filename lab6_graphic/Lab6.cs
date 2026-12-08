@@ -2,6 +2,7 @@ using System;
 using System.Drawing;
 using System.Drawing.Drawing2D;
 using System.Windows.Forms;
+using System.IO;
 
 namespace Lab6
 {
@@ -197,6 +198,24 @@ namespace Lab6
             DrawFish(g, W / 2 + 150, H / 2 + 100, 1.2f, Color.FromArgb(255, 100, 120));
 
             DrawFish(g, W / 2 + 250, H / 2 - 30, 0.8f, Color.FromArgb(120, 220, 180));
+
+            string imagePath = @"C:\Users\Windows 11\source\repos\lab6_graphic\lab6_graphic\86ae0b2400c92d333751c8d9a9ae68e4.png";
+
+            if (File.Exists(imagePath))
+            {
+                using (Image myImage = Image.FromFile(imagePath))
+                {
+                    g.DrawImage(myImage, W - 120, 10, 100, 100);
+                }
+            }
+            else
+            {
+                using (SolidBrush errorBrush = new SolidBrush(Color.Red))
+                using (Font errorFont = new Font("Arial", 10))
+                {
+                    g.DrawString("Нет картинки!", errorFont, errorBrush, W - 120, 10);
+                }
+            }
         }
 
         private void DrawFish(Graphics g, int x, int y, float scale, Color color)

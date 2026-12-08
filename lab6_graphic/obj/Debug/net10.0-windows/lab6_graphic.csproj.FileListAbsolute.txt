@@ -16,3 +16,4 @@ C:\Users\Windows 11\source\repos\lab6_graphic\lab6_graphic\obj\Debug\net10.0-win
 C:\Users\Windows 11\source\repos\lab6_graphic\lab6_graphic\obj\Debug\net10.0-windows\ref\lab6_graphic.dll
 C:\Users\Windows 11\source\repos\lab6_graphic\lab6_graphic\obj\Debug\net10.0-windows\lab6_gra.96F21776.Up2Date
 C:\Users\Windows 11\source\repos\lab6_graphic\lab6_graphic\obj\Debug\net10.0-windows\Lab6.Form1.resources
+C:\Users\Windows 11\source\repos\lab6_graphic\lab6_graphic\obj\Debug\net10.0-windows\lab6_graphic.sourcelink.json
